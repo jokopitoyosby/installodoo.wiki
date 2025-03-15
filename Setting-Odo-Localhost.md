@@ -1,5 +1,5 @@
 Welcome to the installodoo wiki!
 
-Master Password: z26n-2jz9-iyxm
+Master Password: jpc2-6yju-ukms
 
 j.p.s@gmail.com password bismillah
